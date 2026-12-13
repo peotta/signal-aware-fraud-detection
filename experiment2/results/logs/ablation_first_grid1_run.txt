@@ -1,0 +1,72 @@
+[ieee] entities: 199070 total, 35874 with history > warmup (30 d); fraud transactions covered: 4196/20663
+  first-only: 12069 windows after the first positive of their entity removed
+  train: 1126013 windows, 211 positives (0.0002), 27498 entities
+  val: 626788 windows, 67 positives (0.0001), 24027 entities
+  test: 455211 windows, 80 positives (0.0002), 19770 entities
+  D: val AUPRC 0.0038 (window None, grid 1)
+  T: val AUPRC 0.0047 (window None, grid 1)
+  R: val AUPRC 0.0027 (window None, grid 1)
+  S: val AUPRC 0.0012 (window 3, grid 1)
+  C: val AUPRC 0.0119 (window None, grid 1)
+  G: val AUPRC 0.0027 (window None, grid 1)
+  DT: val AUPRC 0.0034 (window None, grid 1)
+  ALL: val AUPRC 0.0010 (window 3, grid 1)
+  ALL-D: val AUPRC 0.0011 (window 3, grid 1)
+  ALL-T: val AUPRC 0.0016 (window 3, grid 1)
+  ALL-R: val AUPRC 0.0014 (window 3, grid 1)
+  ALL-S: val AUPRC 0.0009 (window None, grid 1)
+  ALL-C: val AUPRC 0.0010 (window 3, grid 1)
+  ALL-G: val AUPRC 0.0016 (window 7, grid 1)
+
+dataset   set  n_features  window_days  grid  val_AUPRC  test_AUPRC  ci_lo  ci_hi  test_AUROC  recall@1%FPR  prevalence
+   ieee     D           4          NaN     1     0.0038      0.0039 0.0024 0.0105      0.8740        0.2750      0.0002
+   ieee     T           7          NaN     1     0.0047      0.0041 0.0026 0.0082      0.9210        0.2750      0.0002
+   ieee     R           3          NaN     1     0.0027      0.0070 0.0032 0.0229      0.9527        0.2875      0.0002
+   ieee     S          16       3.0000     1     0.0012      0.0015 0.0011 0.0022      0.8238        0.0875      0.0002
+   ieee     C           9          NaN     1     0.0119      0.0019 0.0009 0.0040      0.6670        0.1500      0.0002
+   ieee     G           7          NaN     1     0.0027      0.0022 0.0016 0.0034      0.9000        0.1625      0.0002
+   ieee    DT          11          NaN     1     0.0034      0.0036 0.0022 0.0086      0.8155        0.2750      0.0002
+   ieee   ALL          46       3.0000     1     0.0010      0.0005 0.0002 0.0021      0.4983        0.0500      0.0002
+   ieee ALL-D          42       3.0000     1     0.0011      0.0002 0.0001 0.0003      0.3712        0.0000      0.0002
+   ieee ALL-T          39       3.0000     1     0.0016      0.0004 0.0002 0.0007      0.4570        0.0250      0.0002
+   ieee ALL-R          43       3.0000     1     0.0014      0.0010 0.0004 0.0038      0.6019        0.1000      0.0002
+   ieee ALL-S          30          NaN     1     0.0009      0.0020 0.0011 0.0040      0.4824        0.2000      0.0002
+   ieee ALL-C          37       3.0000     1     0.0010      0.0015 0.0010 0.0031      0.8370        0.1500      0.0002
+   ieee ALL-G          39       7.0000     1     0.0016      0.0008 0.0005 0.0022      0.8442        0.0375      0.0002
+
+dataset   comparison  dAUPRC   ci_lo   ci_hi
+   ieee ALL vs ALL-D  0.0003  0.0000  0.0019
+   ieee ALL vs ALL-T  0.0002 -0.0004  0.0018
+   ieee ALL vs ALL-R -0.0005 -0.0034  0.0010
+   ieee ALL vs ALL-S -0.0015 -0.0029 -0.0006
+   ieee ALL vs ALL-C -0.0010 -0.0019 -0.0001
+   ieee ALL vs ALL-G -0.0003 -0.0017  0.0012
+   ieee    ALL vs DT -0.0031 -0.0080 -0.0010
+   ieee ALL-S vs ALL  0.0015  0.0006  0.0029
+
+          stage  seconds  n_windows  us_per_window
+         C_prep   0.8910    2208012         0.4035
+         G_prep   5.7573    2208012         2.6075
+ shared_binning  12.9271    2208012         5.8546
+              D   7.2907    2208012         3.3019
+              T   3.2968    2208012         1.4931
+              R   4.3156    2208012         1.9545
+              S 118.6934    2208012        53.7558
+              C   7.8979    2208012         3.5769
+              G   4.9856    2208012         2.2580
+    fit+infer D  11.3702    2208012         5.1495
+    fit+infer T  11.5162    2208012         5.2156
+    fit+infer R   9.4811    2208012         4.2940
+    fit+infer S  19.3860    2208012         8.7799
+    fit+infer C  17.1876    2208012         7.7842
+    fit+infer G  13.3323    2208012         6.0381
+   fit+infer DT  14.4203    2208012         6.5309
+  fit+infer ALL  43.3555    2208012        19.6355
+fit+infer ALL-D  35.3409    2208012        16.0058
+fit+infer ALL-T  26.9846    2208012        12.2212
+fit+infer ALL-R  30.0461    2208012        13.6078
+fit+infer ALL-S  24.6938    2208012        11.1837
+fit+infer ALL-C  32.7182    2208012        14.8180
+fit+infer ALL-G  23.4737    2208012        10.6312
+        C total   8.7889    2208012         3.9804
+        G total  10.7429    2208012         4.8654
