@@ -48,7 +48,7 @@ python -I family_ablation.py --dataset ieee --data <ieee-cis folder> --outdir re
 | `results/main/*_comparisons.csv` | Paired differences ALL vs. ALL minus each family, and ALL vs. D+T | Table 7 |
 | `results/main/*_timing_median.csv` | Median extraction time per family over three runs | Table 8, Figure 5 |
 | `results/main/*_validation.csv` | Validation AUPRC of every configuration tried | Model selection |
-| `results/first_fraud/` | Same analysis keeping only each entity's first positive window (IEEE-CIS) | Table 9 |
+| `results/first_fraud/` | Same analysis keeping only each entity's first positive window (IEEE-CIS) | Table 7 |
 | `results/logs/` | Console output of the runs | |
 
 Measurements were taken on an Intel Core i5-9500T with 16 GB of memory.
