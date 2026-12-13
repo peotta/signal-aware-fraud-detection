@@ -20,3 +20,7 @@ The public datasets of Experiment 2 are not redistributed here; [`experiment2/RE
 ## Requirements
 
 Python 3.14 with NumPy 2.5, pandas 3.1 and scikit-learn 1.9 (see [`requirements.txt`](requirements.txt)). Experiment 1 lists its own requirements in its repository.
+
+## License
+
+The contents of this repository are released under the [MIT License](LICENSE). The `experiment1/` submodule is governed by the terms of its own repository.
