@@ -1,0 +1,6 @@
+transaction_id,account_id,session_id,device_id,channel,location_id,ip_address,network_type,asn_id,latitude,longitude,timestamp,amount,counterparty_id,transaction_type
+TXN_010388,ACC_054,SES_005243,DEV_014,branch,LOC_10,192.0.2.34,mobile,ASN_004,-0.02,-0.02,2026-01-22 17:49:00,55.13,CP_123,transfer
+TXN_010389,ACC_044,SES_005244,DEV_082,web,LOC_03,198.51.100.122,corporate,ASN_006,0.01,-0.01,2026-01-28 20:35:00,112.95,CP_165,transfer
+TXN_010390,ACC_013,SES_005245,DEV_007,web,LOC_11,203.0.113.165,residential,ASN_006,-0.02,0.02,2026-01-30 10:38:00,125.88,CP_010,transfer
+TXN_010391,ACC_001,SES_005246,DEV_075,mobile,LOC_02,203.0.113.162,mobile,ASN_009,-0.01,0.01,2026-01-26 16:55:00,107.4,CP_057,transfer
+TXN_010392,ACC_020,SES_005247,DEV_088,web,LOC_12,198.51.100.161,vpn,ASN_002,0.02,0.02,2026-01-24 20:16:00,56.37,CP_112,transfer

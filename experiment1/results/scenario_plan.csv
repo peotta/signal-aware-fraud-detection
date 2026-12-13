@@ -1,0 +1,16 @@
+scenario_id,scenario_type,account_id,injection_day
+S1,unusual_account_access,ACC_009,30
+S1,unusual_account_access,ACC_032,23
+S1,unusual_account_access,ACC_053,27
+S1,unusual_account_access,ACC_058,25
+S1,unusual_account_access,ACC_070,25
+S2,beneficiary_manipulation,ACC_054,22
+S2,beneficiary_manipulation,ACC_044,28
+S2,beneficiary_manipulation,ACC_013,30
+S2,beneficiary_manipulation,ACC_001,26
+S2,beneficiary_manipulation,ACC_020,24
+S3,transaction_burst,ACC_066,29
+S3,transaction_burst,ACC_049,21
+S3,transaction_burst,ACC_034,21
+S3,transaction_burst,ACC_096,27
+S3,transaction_burst,ACC_018,23

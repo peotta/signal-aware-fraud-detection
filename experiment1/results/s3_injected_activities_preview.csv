@@ -1,0 +1,6 @@
+event_id,account_id,session_id,device_id,channel,location_id,ip_address,network_type,asn_id,latitude,longitude,timestamp,activity_type,outcome,target_id
+EVT_0018265,ACC_066,SES_005248,DEV_106,web,LOC_03,198.51.100.145,corporate,ASN_009,0.01,-0.01,2026-01-29 11:34:00,login,success,
+EVT_0018266,ACC_049,SES_005249,DEV_054,web,LOC_04,198.51.100.15,vpn,ASN_006,0.01,0.01,2026-01-21 20:21:00,login,success,
+EVT_0018267,ACC_034,SES_005250,DEV_056,web,LOC_12,203.0.113.127,residential,ASN_004,0.02,0.02,2026-01-21 06:06:00,login,success,
+EVT_0018268,ACC_096,SES_005251,DEV_081,mobile,LOC_09,198.51.100.108,residential,ASN_005,0.0,0.02,2026-01-27 14:27:00,login,success,
+EVT_0018269,ACC_018,SES_005252,DEV_086,mobile,LOC_11,203.0.113.165,residential,ASN_006,-0.02,0.02,2026-01-23 06:09:00,login,success,

@@ -1,0 +1,11 @@
+event_id,account_id,session_id,device_id,channel,location_id,ip_address,network_type,asn_id,latitude,longitude,timestamp,activity_type,outcome,target_id
+EVT_0018255,ACC_054,SES_005243,DEV_014,branch,LOC_10,192.0.2.34,mobile,ASN_004,-0.02,-0.02,2026-01-22 17:34:00,login,success,
+EVT_0018256,ACC_054,SES_005243,DEV_014,branch,LOC_10,192.0.2.34,mobile,ASN_004,-0.02,-0.02,2026-01-22 17:39:00,beneficiary_add,success,CP_123
+EVT_0018257,ACC_044,SES_005244,DEV_082,web,LOC_03,198.51.100.122,corporate,ASN_006,0.01,-0.01,2026-01-28 20:20:00,login,success,
+EVT_0018258,ACC_044,SES_005244,DEV_082,web,LOC_03,198.51.100.122,corporate,ASN_006,0.01,-0.01,2026-01-28 20:25:00,beneficiary_add,success,CP_165
+EVT_0018259,ACC_013,SES_005245,DEV_007,web,LOC_11,203.0.113.165,residential,ASN_006,-0.02,0.02,2026-01-30 10:23:00,login,success,
+EVT_0018260,ACC_013,SES_005245,DEV_007,web,LOC_11,203.0.113.165,residential,ASN_006,-0.02,0.02,2026-01-30 10:28:00,beneficiary_add,success,CP_010
+EVT_0018261,ACC_001,SES_005246,DEV_075,mobile,LOC_02,203.0.113.162,mobile,ASN_009,-0.01,0.01,2026-01-26 16:40:00,login,success,
+EVT_0018262,ACC_001,SES_005246,DEV_075,mobile,LOC_02,203.0.113.162,mobile,ASN_009,-0.01,0.01,2026-01-26 16:45:00,beneficiary_add,success,CP_057
+EVT_0018263,ACC_020,SES_005247,DEV_088,web,LOC_12,198.51.100.161,vpn,ASN_002,0.02,0.02,2026-01-24 20:01:00,login,success,
+EVT_0018264,ACC_020,SES_005247,DEV_088,web,LOC_12,198.51.100.161,vpn,ASN_002,0.02,0.02,2026-01-24 20:06:00,beneficiary_add,success,CP_112

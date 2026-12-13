@@ -1,0 +1,16 @@
+scenario_id,scenario_type,account_id,injection_day,episode_id,synthetic_fraud_label,is_injected,injected_transaction_count,injected_activity_count
+S1,unusual_account_access,ACC_009,30,EP_S1_ACC_009,1,True,1,2
+S1,unusual_account_access,ACC_032,23,EP_S1_ACC_032,1,True,1,2
+S1,unusual_account_access,ACC_053,27,EP_S1_ACC_053,1,True,1,2
+S1,unusual_account_access,ACC_058,25,EP_S1_ACC_058,1,True,1,2
+S1,unusual_account_access,ACC_070,25,EP_S1_ACC_070,1,True,1,2
+S2,beneficiary_manipulation,ACC_054,22,EP_S2_ACC_054,1,True,1,2
+S2,beneficiary_manipulation,ACC_044,28,EP_S2_ACC_044,1,True,1,2
+S2,beneficiary_manipulation,ACC_013,30,EP_S2_ACC_013,1,True,1,2
+S2,beneficiary_manipulation,ACC_001,26,EP_S2_ACC_001,1,True,1,2
+S2,beneficiary_manipulation,ACC_020,24,EP_S2_ACC_020,1,True,1,2
+S3,transaction_burst,ACC_066,29,EP_S3_ACC_066,1,True,6,1
+S3,transaction_burst,ACC_049,21,EP_S3_ACC_049,1,True,3,1
+S3,transaction_burst,ACC_034,21,EP_S3_ACC_034,1,True,4,1
+S3,transaction_burst,ACC_096,27,EP_S3_ACC_096,1,True,3,1
+S3,transaction_burst,ACC_018,23,EP_S3_ACC_018,1,True,6,1

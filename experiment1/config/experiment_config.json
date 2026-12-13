@@ -1,0 +1,69 @@
+
+{
+  "random_seed": 42,
+  "generator_version": "0.3.0",
+  "n_accounts": 100,
+  "n_days": 30,
+  "baseline_days": 20,
+  "injection_days": 10,
+  "scenario_injection": {
+    "start_day": 21,
+    "end_day": 30,
+    "accounts_per_scenario": 5,
+    "allow_account_overlap": false,
+    "ensure_daily_coverage": true,
+    "max_episodes_per_day": 2,
+    "scenario_seed": 1042,
+    "minimum_baseline_transactions": 20
+  },
+  "target_transactions_min": 10000,
+  "target_transactions_max": 15000,
+  "n_counterparties": 200,
+  "n_devices": 120,
+  "n_locations": 12,
+  "channels": [
+    "web",
+    "mobile",
+    "branch"
+  ],
+  "account_activity_types": [
+    "login",
+    "failed_login",
+    "balance_inquiry",
+    "limit_inquiry",
+    "beneficiary_view",
+    "beneficiary_add",
+    "statement_view",
+    "device_registration"
+  ],
+  "sessions_per_account_day_min": 1,
+  "sessions_per_account_day_max": 3,
+  "daily_engagement_probability": 0.85,
+  "n_networks": 60,
+  "n_asns": 12,
+  "network_types": [
+    "residential",
+    "mobile",
+    "corporate",
+    "vpn"
+  ],
+  "synthetic_ip_ranges": [
+    "192.0.2.0/24",
+    "198.51.100.0/24",
+    "203.0.113.0/24"
+  ],
+  "location_coordinates": {
+    "LOC_01": [-0.010, -0.010],
+    "LOC_02": [-0.010, 0.010],
+    "LOC_03": [0.010, -0.010],
+    "LOC_04": [0.010, 0.010],
+    "LOC_05": [0.000, 0.000],
+    "LOC_06": [-0.020, 0.000],
+    "LOC_07": [0.020, 0.000],
+    "LOC_08": [0.000, -0.020],
+    "LOC_09": [0.000, 0.020],
+    "LOC_10": [-0.020, -0.020],
+    "LOC_11": [-0.020, 0.020],
+    "LOC_12": [0.020, 0.020]
+  }
+}

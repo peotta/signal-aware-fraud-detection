@@ -1,0 +1,5 @@
+"Algorithm","Hash","Path"
+"SHA256","BEFEE2022932ACEBB30580CDA9B5A9E1576FD0FEC0B97727A4A149E3DDB4A34C","C:\Users\saras\Documents\signal-aware-fraud-experiment\data\synthetic\accounts.csv"
+"SHA256","54B488FB7ADAD7FD0D0D5C1D5C02DA718E9441DCAFFF746C3713EBC7CD3E7A77","C:\Users\saras\Documents\signal-aware-fraud-experiment\data\synthetic\transactions_base.csv"
+"SHA256","878A3D4F6F5536A3043FBC78CA8545F16329ECEC5E66CDA71ED4740E532D76AB","C:\Users\saras\Documents\signal-aware-fraud-experiment\data\synthetic\account_activity_base.csv"
+"SHA256","285E2EC41563C1B104CE53DF22D53FABA8FE95DAA1B6502702F559F8DD40FD49","C:\Users\saras\Documents\signal-aware-fraud-experiment\data\synthetic\network_registry.csv"
