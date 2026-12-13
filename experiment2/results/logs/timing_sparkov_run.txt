@@ -1,0 +1,15 @@
+run 1: 607994 windows
+run 2: 607994 windows
+run 3: 607994 windows
+dataset          stage  median_s     min_s     max_s  n_windows  us_per_window                                              machine
+sparkov         C_prep  1.638879  1.370736  2.084035     607994       2.695551 Intel64 Family 6 Model 158 Stepping 10, GenuineIntel
+sparkov         G_prep  9.469412  8.885204 10.329459     607994      15.574844 Intel64 Family 6 Model 158 Stepping 10, GenuineIntel
+sparkov shared_binning  0.686586  0.623998  0.711472     607994       1.129264 Intel64 Family 6 Model 158 Stepping 10, GenuineIntel
+sparkov              D  0.698402  0.671109  0.770762     607994       1.148699 Intel64 Family 6 Model 158 Stepping 10, GenuineIntel
+sparkov              T  0.335562  0.301683  0.350517     607994       0.551916 Intel64 Family 6 Model 158 Stepping 10, GenuineIntel
+sparkov              R  0.286380  0.278392  0.314099     607994       0.471024 Intel64 Family 6 Model 158 Stepping 10, GenuineIntel
+sparkov              S 30.939965 28.728255 32.671539     607994      50.888602 Intel64 Family 6 Model 158 Stepping 10, GenuineIntel
+sparkov              C  0.330590  0.313482  0.334514     607994       0.543739 Intel64 Family 6 Model 158 Stepping 10, GenuineIntel
+sparkov              G  0.159674  0.147936  0.170481     607994       0.262625 Intel64 Family 6 Model 158 Stepping 10, GenuineIntel
+sparkov        C total  1.973393  1.684218  2.414625     607994       3.245745 Intel64 Family 6 Model 158 Stepping 10, GenuineIntel
+sparkov        G total  9.639892  9.033140 10.489134     607994      15.855243 Intel64 Family 6 Model 158 Stepping 10, GenuineIntel

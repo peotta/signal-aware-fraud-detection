@@ -1,0 +1,15 @@
+run 1: 2220081 windows
+run 2: 2220081 windows
+run 3: 2220081 windows
+dataset          stage   median_s      min_s      max_s  n_windows  us_per_window                                              machine
+   ieee         C_prep   1.173943   0.856539   1.225566    2220081       0.528784 Intel64 Family 6 Model 158 Stepping 10, GenuineIntel
+   ieee         G_prep   6.701186   5.111456   6.855143    2220081       3.018442 Intel64 Family 6 Model 158 Stepping 10, GenuineIntel
+   ieee shared_binning  17.054469  16.659343  17.671608    2220081       7.681913 Intel64 Family 6 Model 158 Stepping 10, GenuineIntel
+   ieee              D   9.782120   9.436531  10.095432    2220081       4.406200 Intel64 Family 6 Model 158 Stepping 10, GenuineIntel
+   ieee              T   4.453670   4.333112   4.620420    2220081       2.006084 Intel64 Family 6 Model 158 Stepping 10, GenuineIntel
+   ieee              R   5.666533   5.480134   5.855078    2220081       2.552399 Intel64 Family 6 Model 158 Stepping 10, GenuineIntel
+   ieee              S 156.499155 150.029445 161.894168    2220081      70.492543 Intel64 Family 6 Model 158 Stepping 10, GenuineIntel
+   ieee              C  10.715584  10.304735  11.007725    2220081       4.826664 Intel64 Family 6 Model 158 Stepping 10, GenuineIntel
+   ieee              G   6.669536   6.379646   6.864613    2220081       3.004186 Intel64 Family 6 Model 158 Stepping 10, GenuineIntel
+   ieee        C total  11.572123  11.530301  12.181667    2220081       5.212478 Intel64 Family 6 Model 158 Stepping 10, GenuineIntel
+   ieee        G total  13.080831  11.780993  13.719756    2220081       5.892051 Intel64 Family 6 Model 158 Stepping 10, GenuineIntel

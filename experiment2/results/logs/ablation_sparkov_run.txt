@@ -1,0 +1,71 @@
+[sparkov] entities: 999 total, 908 with history > warmup (60 d); fraud transactions covered: 8747/9651
+  train: 276665 windows, 761 positives (0.0028), 908 entities
+  val: 156176 windows, 414 positives (0.0027), 908 entities
+  test: 175153 windows, 396 positives (0.0023), 908 entities
+  D: val AUPRC 0.8321 (window None, grid 1)
+  T: val AUPRC 0.2864 (window None, grid 0)
+  R: val AUPRC 0.0896 (window None, grid 0)
+  S: val AUPRC 0.0182 (window 3, grid 1)
+  C: val AUPRC 0.0133 (window None, grid 0)
+  G: val AUPRC 0.0068 (window None, grid 0)
+  DT: val AUPRC 0.8976 (window None, grid 1)
+  ALL: val AUPRC 0.9112 (window 7, grid 1)
+  ALL-D: val AUPRC 0.3066 (window 3, grid 1)
+  ALL-T: val AUPRC 0.8565 (window 3, grid 1)
+  ALL-R: val AUPRC 0.9070 (window 14, grid 1)
+  ALL-S: val AUPRC 0.9067 (window None, grid 1)
+  ALL-C: val AUPRC 0.9090 (window 7, grid 1)
+  ALL-G: val AUPRC 0.9169 (window 7, grid 1)
+
+dataset   set  n_features  window_days  grid  val_AUPRC  test_AUPRC  ci_lo  ci_hi  test_AUROC  recall@1%FPR  prevalence
+sparkov     D           4          NaN     1     0.8321      0.7890 0.7474 0.8275      0.9663        0.8687      0.0023
+sparkov     T           7          NaN     0     0.2864      0.2079 0.1691 0.2564      0.9364        0.4848      0.0023
+sparkov     R           3          NaN     0     0.0896      0.0264 0.0177 0.0435      0.7910        0.1591      0.0023
+sparkov     S          16       3.0000     1     0.0182      0.0130 0.0082 0.0220      0.7402        0.0884      0.0023
+sparkov     C           5          NaN     0     0.0133      0.0081 0.0062 0.0111      0.7413        0.0909      0.0023
+sparkov     G           3          NaN     0     0.0068      0.0043 0.0036 0.0051      0.7031        0.0227      0.0023
+sparkov    DT          11          NaN     1     0.8976      0.7500 0.7036 0.7938      0.9709        0.9040      0.0023
+sparkov   ALL          38       7.0000     1     0.9112      0.8104 0.7704 0.8451      0.9650        0.9066      0.0023
+sparkov ALL-D          34       3.0000     1     0.3066      0.2317 0.1843 0.2816      0.9350        0.4848      0.0023
+sparkov ALL-T          31       3.0000     1     0.8565      0.4669 0.4159 0.5249      0.9036        0.8131      0.0023
+sparkov ALL-R          35      14.0000     1     0.9070      0.8041 0.7586 0.8425      0.9725        0.8939      0.0023
+sparkov ALL-S          22          NaN     1     0.9067      0.7063 0.6601 0.7514      0.9416        0.8636      0.0023
+sparkov ALL-C          33       7.0000     1     0.9090      0.5147 0.4614 0.5690      0.9078        0.8283      0.0023
+sparkov ALL-G          35       7.0000     1     0.9169      0.8611 0.8279 0.8914      0.9890        0.9192      0.0023
+
+dataset   comparison  dAUPRC   ci_lo   ci_hi
+sparkov ALL vs ALL-D  0.5787  0.5285  0.6271
+sparkov ALL vs ALL-T  0.3435  0.2956  0.3881
+sparkov ALL vs ALL-R  0.0063 -0.0314  0.0408
+sparkov ALL vs ALL-S  0.1041  0.0613  0.1439
+sparkov ALL vs ALL-C  0.2957  0.2464  0.3443
+sparkov ALL vs ALL-G -0.0507 -0.0788 -0.0266
+sparkov    ALL vs DT  0.0604  0.0183  0.0996
+sparkov ALL-S vs ALL -0.1041 -0.1439 -0.0613
+
+          stage  seconds  n_windows  us_per_window
+         C_prep   1.3297     607994         2.1870
+         G_prep   9.1574     607994        15.0616
+ shared_binning   0.4506     607994         0.7412
+              D   0.4426     607994         0.7279
+              T   0.2607     607994         0.4288
+              R   0.1958     607994         0.3220
+              S  23.9611     607994        39.4101
+              C   0.2600     607994         0.4276
+              G   0.1305     607994         0.2146
+    fit+infer D   5.5965     607994         9.2049
+    fit+infer T   3.4953     607994         5.7489
+    fit+infer R   3.1642     607994         5.2044
+    fit+infer S   5.4579     607994         8.9769
+    fit+infer C   3.1376     607994         5.1605
+    fit+infer G   2.9442     607994         4.8424
+   fit+infer DT   5.0798     607994         8.3550
+  fit+infer ALL  10.7922     607994        17.7505
+fit+infer ALL-D  17.4653     607994        28.7260
+fit+infer ALL-T  11.0028     607994        18.0968
+fit+infer ALL-R   8.6182     607994        14.1748
+fit+infer ALL-S   6.8708     607994        11.3007
+fit+infer ALL-C   8.2357     607994        13.5457
+fit+infer ALL-G   9.6340     607994        15.8456
+        C total   1.5896     607994         2.6146
+        G total   9.2879     607994        15.2762
