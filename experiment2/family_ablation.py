@@ -24,11 +24,12 @@ Families (one daily window per entity):
                                domain, or device fingerprint (model, OS, browser,
                                resolution) in the previous 30 d
 
-Feature sets: each family alone, DT (the B0 baseline), ALL, and ALL minus each family.
+Feature sets: each family alone, DT (amount and count aggregates), ALL, and ALL minus each family.
 Novelty is causal (a value is new if the entity never used it before the transaction).
 
 Usage:
   python -I family_ablation.py --dataset ieee --data <dir> --outdir <dir> [--boot 1000]
+                               [--first-only] [--grid 0|1]
 """
 import argparse
 import sys

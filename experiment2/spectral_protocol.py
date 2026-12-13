@@ -1,6 +1,9 @@
-"""Validation-based protocol for the per-user spectral analysis (Sparkov and IEEE-CIS).
+"""Shared building blocks of Experiment 2: entity construction, daily windows, spectral
+descriptors, classifier settings (GRID, FIXED) and model fitting. family_ablation.py
+imports this module. Run directly, it reproduces an earlier spectral-only protocol
+(feature sets B0-B4 below) that is not reported in the article.
 
-Differences from spectral_fraud.py:
+Protocol:
   * Three time-ordered splits: train, validation, test.
   * The baseline does not depend on the spectral window (fixed 24 h and 7 d features).
   * The window length and the classifier setting are chosen on the validation split,
